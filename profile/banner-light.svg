@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none">
+  <defs>
+    <linearGradient id="wyndPlane1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2245C8"/>
+      <stop offset="100%" stop-color="#1E3A9F"/>
+    </linearGradient>
+    <linearGradient id="wyndPlane2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="wyndPlane3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5CE1FF"/>
+      <stop offset="100%" stop-color="#29B6F6"/>
+    </linearGradient>
+    <clipPath id="frame">
+      <rect width="1200" height="300" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <!-- Light Mica base -->
+    <rect width="1200" height="300" fill="#F3F5F9"/>
+
+    <!-- Subtle architectural grid -->
+    <g stroke="#DDE2EC" stroke-opacity="0.7" stroke-width="1">
+      <line x1="0" y1="100" x2="1200" y2="100"/>
+      <line x1="0" y1="200" x2="1200" y2="200"/>
+      <line x1="400" y1="0" x2="400" y2="300"/>
+      <line x1="800" y1="0" x2="800" y2="300"/>
+    </g>
+
+    <!-- Right: Calm Fluent 2 Light Mica window layers -->
+    <g transform="translate(724, 36)">
+      <!-- Background window -->
+      <rect x="64" y="0" width="348" height="172" rx="10" fill="#FFFFFF" fill-opacity="0.78" stroke="#DDE2EC" stroke-width="1"/>
+      <line x1="64" y1="32" x2="412" y2="32" stroke="#DDE2EC" stroke-width="1"/>
+      <rect x="80" y="13" width="60" height="6" rx="3" fill="#4B5563" fill-opacity="0.3"/>
+
+      <!-- Active foreground window -->
+      <rect x="0" y="28" width="364" height="168" rx="10" fill="#FFFFFF" stroke="#DDE2EC" stroke-width="1"/>
+      <line x1="0" y1="60" x2="364" y2="60" stroke="#DDE2EC" stroke-width="1"/>
+      <rect x="16" y="41" width="68" height="6" rx="3" fill="#2563EB"/>
+      <circle cx="344" cy="44" r="3.5" fill="#4B5563" fill-opacity="0.45"/>
+      <circle cx="328" cy="44" r="3.5" fill="#4B5563" fill-opacity="0.25"/>
+      <circle cx="312" cy="44" r="3.5" fill="#4B5563" fill-opacity="0.25"/>
+
+      <!-- Sidebar + workspace panes -->
+      <rect x="16" y="76" width="92" height="104" rx="6" fill="#F3F5F9" stroke="#DDE2EC" stroke-width="1"/>
+      <rect x="28" y="90" width="68" height="8" rx="4" fill="#2563EB"/>
+      <rect x="28" y="108" width="52" height="6" rx="3" fill="#4B5563" fill-opacity="0.35"/>
+      <rect x="28" y="124" width="60" height="6" rx="3" fill="#4B5563" fill-opacity="0.24"/>
+      <rect x="28" y="140" width="44" height="6" rx="3" fill="#4B5563" fill-opacity="0.24"/>
+
+      <rect x="120" y="76" width="228" height="104" rx="6" fill="#F3F5F9" stroke="#DDE2EC" stroke-width="1"/>
+      <rect x="136" y="92" width="120" height="8" rx="4" fill="#111827" fill-opacity="0.8"/>
+      <rect x="136" y="110" width="196" height="6" rx="3" fill="#4B5563" fill-opacity="0.35"/>
+      <rect x="136" y="124" width="164" height="6" rx="3" fill="#4B5563" fill-opacity="0.24"/>
+      <rect x="136" y="146" width="76" height="20" rx="5" fill="#2563EB"/>
+      <rect x="220" y="146" width="64" height="20" rx="5" fill="#FFFFFF" stroke="#DDE2EC" stroke-width="1"/>
+
+      <!-- Taskbar -->
+      <rect x="64" y="210" width="284" height="24" rx="8" fill="#FFFFFF" stroke="#DDE2EC" stroke-width="1"/>
+      <rect x="158" y="217" width="12" height="10" rx="3" fill="#38BDF8"/>
+      <rect x="178" y="217" width="12" height="10" rx="3" fill="#2563EB"/>
+      <rect x="198" y="217" width="12" height="10" rx="3" fill="#4B5563" fill-opacity="0.35"/>
+      <rect x="218" y="217" width="12" height="10" rx="3" fill="#4B5563" fill-opacity="0.35"/>
+      <rect x="238" y="217" width="12" height="10" rx="3" fill="#4B5563" fill-opacity="0.22"/>
+    </g>
+
+    <!-- Left: Official Wynd 3-plane cascading mark (#1E40AF -> #2563EB -> #38BDF8) + IBM Plex Typography -->
+    <g transform="translate(64, 68)">
+      <g>
+        <rect x="0"  y="0"  width="36" height="36" rx="10" fill="url(#wyndPlane1)"/>
+        <rect x="10" y="10" width="36" height="36" rx="10" fill="url(#wyndPlane2)" stroke="#93C5FD" stroke-opacity="0.35" stroke-width="0.9"/>
+        <rect x="20" y="20" width="36" height="36" rx="10" fill="url(#wyndPlane3)" stroke="#E0F2FE" stroke-opacity="0.55" stroke-width="0.9"/>
+      </g>
+
+      <text x="76" y="42" fill="#111827" font-family="'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="44" font-weight="700" letter-spacing="-0.8">Wynd</text>
+
+      <text x="0" y="96" fill="#4B5563" font-family="'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="19" font-weight="400">Pure-Rust Wayland desktop environment for Linux</text>
+
+      <g transform="translate(0, 122)" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="500">
+        <rect x="0" y="0" width="88" height="28" rx="6" fill="#FFFFFF" stroke="#DDE2EC"/>
+        <text x="44" y="18" text-anchor="middle" fill="#111827">Smithay</text>
+
+        <rect x="96" y="0" width="114" height="28" rx="6" fill="#FFFFFF" stroke="#DDE2EC"/>
+        <text x="153" y="18" text-anchor="middle" fill="#111827">wgpu Vulkan</text>
+
+        <rect x="218" y="0" width="68" height="28" rx="6" fill="#FFFFFF" stroke="#DDE2EC"/>
+        <text x="252" y="18" text-anchor="middle" fill="#111827">GPUI</text>
+
+        <rect x="294" y="0" width="92" height="28" rx="6" fill="#2563EB"/>
+        <text x="340" y="18" text-anchor="middle" fill="#FFFFFF">Fluent 2</text>
+
+        <rect x="394" y="0" width="66" height="28" rx="6" fill="#FFFFFF" stroke="#DDE2EC"/>
+        <circle cx="410" cy="14" r="3.5" fill="#D97736"/>
+        <text x="435" y="18" text-anchor="middle" fill="#4B5563">WIP</text>
+      </g>
+    </g>
+
+    <rect x="0.5" y="0.5" width="1199" height="299" rx="11.5" stroke="#DDE2EC"/>
+  </g>
+</svg>
